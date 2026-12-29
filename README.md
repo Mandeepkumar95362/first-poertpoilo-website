@@ -1,3 +1,5 @@
+<a href="http://127.0.0.1:5500/index_1.html" target="blank"> **visit now**</a>
+
 ## Portfolio-Website
 Portfolio website built using HTML5, CSS3, JavaScript, and jQuery.
 
